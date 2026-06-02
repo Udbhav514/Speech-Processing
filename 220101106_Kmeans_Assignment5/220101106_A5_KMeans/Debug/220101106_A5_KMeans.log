@@ -1,0 +1,21 @@
+﻿Build started 23-10-2025 16:39:04.
+     1>Project "C:\Users\91810\OneDrive\Desktop\SpeechAssig\220101106_Kmeans_Assignment5\220101106_A5_KMeans\220101106_A5_KMeans.vcxproj" on node 2 (build target(s)).
+     1>InitializeBuildStatus:
+         Creating "Debug\220101106_A5_KMeans.unsuccessfulbuild" because "AlwaysCreate" was specified.
+       ClCompile:
+         All outputs are up-to-date.
+         All outputs are up-to-date.
+       ManifestResourceCompile:
+         All outputs are up-to-date.
+       Link:
+         All outputs are up-to-date.
+       Manifest:
+         All outputs are up-to-date.
+       FinalizeBuildStatus:
+         Deleting file "Debug\220101106_A5_KMeans.unsuccessfulbuild".
+         Touching "Debug\220101106_A5_KMeans.lastbuildstate".
+     1>Done Building Project "C:\Users\91810\OneDrive\Desktop\SpeechAssig\220101106_Kmeans_Assignment5\220101106_A5_KMeans\220101106_A5_KMeans.vcxproj" (build target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:00:00.12

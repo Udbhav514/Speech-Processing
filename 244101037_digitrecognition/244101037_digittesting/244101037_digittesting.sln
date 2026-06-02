@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "244101037_digittesting", "244101037_digittesting\244101037_digittesting.vcxproj", "{1606FB2F-376C-4108-8B5D-8391F7787F21}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1606FB2F-376C-4108-8B5D-8391F7787F21}.Debug|Win32.ActiveCfg = Debug|Win32
+		{1606FB2F-376C-4108-8B5D-8391F7787F21}.Debug|Win32.Build.0 = Debug|Win32
+		{1606FB2F-376C-4108-8B5D-8391F7787F21}.Release|Win32.ActiveCfg = Release|Win32
+		{1606FB2F-376C-4108-8B5D-8391F7787F21}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

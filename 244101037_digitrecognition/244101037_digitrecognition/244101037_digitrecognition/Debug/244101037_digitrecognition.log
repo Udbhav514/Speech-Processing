@@ -1,0 +1,54 @@
+﻿Build started 01-11-2024 18:29:22.
+     1>Project "C:\Users\HP NOTEBOOK\Desktop\speech processing\244101037_digitrecognition\244101037_digitrecognition\244101037_digitrecognition.vcxproj" on node 2 (build target(s)).
+     1>InitializeBuildStatus:
+         Creating "Debug\244101037_digitrecognition.unsuccessfulbuild" because "AlwaysCreate" was specified.
+       ClCompile:
+         All outputs are up-to-date.
+         C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\CL.exe /c /ZI /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yu"StdAfx.h" /Fp"Debug\244101037_digitrecognition.pch" /Fo"Debug\\" /Fd"Debug\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt 244101037_digitrecognition.cpp
+         244101037_digitrecognition.cpp
+     1>c:\users\hp notebook\desktop\speech processing\244101037_digitrecognition\244101037_digitrecognition\244101037_digitrecognition.cpp(49): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(234) : see declaration of 'fopen'
+     1>c:\users\hp notebook\desktop\speech processing\244101037_digitrecognition\244101037_digitrecognition\244101037_digitrecognition.cpp(59): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(253) : see declaration of 'fscanf'
+     1>c:\users\hp notebook\desktop\speech processing\244101037_digitrecognition\244101037_digitrecognition\244101037_digitrecognition.cpp(84): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(253) : see declaration of 'fscanf'
+     1>c:\users\hp notebook\desktop\speech processing\244101037_digitrecognition\244101037_digitrecognition\244101037_digitrecognition.cpp(203): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(371) : see declaration of 'sprintf'
+     1>c:\users\hp notebook\desktop\speech processing\244101037_digitrecognition\244101037_digitrecognition\244101037_digitrecognition.cpp(421): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(234) : see declaration of 'fopen'
+     1>c:\users\hp notebook\desktop\speech processing\244101037_digitrecognition\244101037_digitrecognition\244101037_digitrecognition.cpp(511): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(234) : see declaration of 'fopen'
+     1>c:\users\hp notebook\desktop\speech processing\244101037_digitrecognition\244101037_digitrecognition\244101037_digitrecognition.cpp(514): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(253) : see declaration of 'fscanf'
+     1>c:\users\hp notebook\desktop\speech processing\244101037_digitrecognition\244101037_digitrecognition\244101037_digitrecognition.cpp(521): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(234) : see declaration of 'fopen'
+     1>c:\users\hp notebook\desktop\speech processing\244101037_digitrecognition\244101037_digitrecognition\244101037_digitrecognition.cpp(524): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(253) : see declaration of 'fscanf'
+     1>c:\users\hp notebook\desktop\speech processing\244101037_digitrecognition\244101037_digitrecognition\244101037_digitrecognition.cpp(530): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(234) : see declaration of 'fopen'
+     1>c:\users\hp notebook\desktop\speech processing\244101037_digitrecognition\244101037_digitrecognition\244101037_digitrecognition.cpp(532): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(253) : see declaration of 'fscanf'
+     1>c:\users\hp notebook\desktop\speech processing\244101037_digitrecognition\244101037_digitrecognition\244101037_digitrecognition.cpp(625): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(371) : see declaration of 'sprintf'
+     1>c:\users\hp notebook\desktop\speech processing\244101037_digitrecognition\244101037_digitrecognition\244101037_digitrecognition.cpp(626): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(234) : see declaration of 'fopen'
+       ManifestResourceCompile:
+         All outputs are up-to-date.
+       Link:
+         C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"C:\Users\HP NOTEBOOK\Desktop\speech processing\244101037_digitrecognition\Debug\244101037_digitrecognition.exe" /INCREMENTAL /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /ManifestFile:"Debug\244101037_digitrecognition.exe.intermediate.manifest" /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /DEBUG /PDB:"C:\Users\HP NOTEBOOK\Desktop\speech processing\244101037_digitrecognition\Debug\244101037_digitrecognition.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:\Users\HP NOTEBOOK\Desktop\speech processing\244101037_digitrecognition\Debug\244101037_digitrecognition.lib" /MACHINE:X86 Debug\244101037_digitrecognition.exe.embed.manifest.res
+         Debug\244101037_digitrecognition.obj
+         Debug\stdafx.obj
+       Manifest:
+         C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\mt.exe /nologo /verbose /out:"Debug\244101037_digitrecognition.exe.embed.manifest" /manifest Debug\244101037_digitrecognition.exe.intermediate.manifest
+         All outputs are up-to-date.
+       LinkEmbedManifest:
+         All outputs are up-to-date.
+         244101037_digitrecognition.vcxproj -> C:\Users\HP NOTEBOOK\Desktop\speech processing\244101037_digitrecognition\Debug\244101037_digitrecognition.exe
+       FinalizeBuildStatus:
+         Deleting file "Debug\244101037_digitrecognition.unsuccessfulbuild".
+         Touching "Debug\244101037_digitrecognition.lastbuildstate".
+     1>Done Building Project "C:\Users\HP NOTEBOOK\Desktop\speech processing\244101037_digitrecognition\244101037_digitrecognition\244101037_digitrecognition.vcxproj" (build target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:00:01.23

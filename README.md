@@ -1,7 +1,5 @@
 # Speech Processing
 
-Solutions to assignments from the Speech Processing course.
+This repository contains assignment solutions for the Speech Processing course.
 
-Credits: Rishi for his help and Claude AI for assistance in preparing the solutions.
-
-For educational and reference purposes only.
+A big thanks to my friend Rishi for helping me out during the course, and to Claude for assisting with the solutions. Use them as a reference and learning resource.
